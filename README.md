@@ -32,20 +32,20 @@ I like making code run fast: on a CPU first, then a GPU, then a cluster. I'm loo
 ### 🧰 Languages and Tools
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/python/python-original.svg" alt="Python" title="Python" width="38" height="38"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/java/java-original.svg" alt="Java" title="Java" width="38" height="38"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/c/c-original.svg" alt="C" title="C" width="38" height="38"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="38" height="38"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="38" height="38"/>&nbsp;
+  <img src="./icons/python.svg" alt="Python" title="Python" width="38" height="38"/>&nbsp;
+  <img src="./icons/java.svg" alt="Java" title="Java" width="38" height="38"/>&nbsp;
+  <img src="./icons/c.svg" alt="C" title="C" width="38" height="38"/>&nbsp;
+  <img src="./icons/cplusplus.svg" alt="C++" title="C++" width="38" height="38"/>&nbsp;
+  <img src="./icons/javascript.svg" alt="JavaScript" title="JavaScript" width="38" height="38"/>&nbsp;
   <img src="./cuda.svg" alt="CUDA" title="CUDA" width="38" height="38"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="38" height="38"/>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./pandas-dark.svg"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" width="38" height="38"/></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./scikitlearn-dark.svg"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" title="scikit-learn" width="38" height="38"/></picture>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="38" height="38"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="38" height="38"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="38" height="38"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/git/git-original.svg" alt="Git" title="Git" width="38" height="38"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="38" height="38"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="38" height="38"/>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./bash-dark.svg"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/bash/bash-original.svg" alt="Bash" title="Bash" width="38" height="38"/></picture>
+  <img src="./icons/numpy.svg" alt="NumPy" title="NumPy" width="38" height="38"/>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./pandas-dark.svg"><img src="./icons/pandas.svg" alt="pandas" title="pandas" width="38" height="38"/></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./scikitlearn-dark.svg"><img src="./icons/scikitlearn.svg" alt="scikit-learn" title="scikit-learn" width="38" height="38"/></picture>&nbsp;
+  <img src="./icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="38" height="38"/>&nbsp;
+  <img src="./icons/mysql.svg" alt="MySQL" title="MySQL" width="38" height="38"/>&nbsp;
+  <img src="./icons/docker.svg" alt="Docker" title="Docker" width="38" height="38"/>&nbsp;
+  <img src="./icons/git.svg" alt="Git" title="Git" width="38" height="38"/>&nbsp;
+  <img src="./icons/githubactions.svg" alt="GitHub Actions" title="GitHub Actions" width="38" height="38"/>&nbsp;
+  <img src="./icons/linux.svg" alt="Linux" title="Linux" width="38" height="38"/>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./bash-dark.svg"><img src="./icons/bash.svg" alt="Bash" title="Bash" width="38" height="38"/></picture>
 </p>
