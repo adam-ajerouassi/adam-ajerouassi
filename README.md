@@ -37,15 +37,15 @@ I like making code run fast: on a CPU first, then a GPU, then a cluster. I'm loo
   <img src="./icons/c.svg" alt="C" title="C" width="38" height="38"/>&nbsp;
   <img src="./icons/cplusplus.svg" alt="C++" title="C++" width="38" height="38"/>&nbsp;
   <img src="./icons/javascript.svg" alt="JavaScript" title="JavaScript" width="38" height="38"/>&nbsp;
-  <img src="./cuda.svg" alt="CUDA" title="CUDA" width="38" height="38"/>&nbsp;
+  <img src="./icons/cuda.svg" alt="CUDA" title="CUDA" width="38" height="38"/>&nbsp;
   <img src="./icons/numpy.svg" alt="NumPy" title="NumPy" width="38" height="38"/>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./pandas-dark.svg"><img src="./icons/pandas.svg" alt="pandas" title="pandas" width="38" height="38"/></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./scikitlearn-dark.svg"><img src="./icons/scikitlearn.svg" alt="scikit-learn" title="scikit-learn" width="38" height="38"/></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/pandas-dark.svg"><img src="./icons/pandas.svg" alt="pandas" title="pandas" width="38" height="38"/></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/scikitlearn-dark.svg"><img src="./icons/scikitlearn.svg" alt="scikit-learn" title="scikit-learn" width="38" height="38"/></picture>&nbsp;
   <img src="./icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="38" height="38"/>&nbsp;
   <img src="./icons/mysql.svg" alt="MySQL" title="MySQL" width="38" height="38"/>&nbsp;
   <img src="./icons/docker.svg" alt="Docker" title="Docker" width="38" height="38"/>&nbsp;
   <img src="./icons/git.svg" alt="Git" title="Git" width="38" height="38"/>&nbsp;
   <img src="./icons/githubactions.svg" alt="GitHub Actions" title="GitHub Actions" width="38" height="38"/>&nbsp;
   <img src="./icons/linux.svg" alt="Linux" title="Linux" width="38" height="38"/>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./bash-dark.svg"><img src="./icons/bash.svg" alt="Bash" title="Bash" width="38" height="38"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/bash-dark.svg"><img src="./icons/bash.svg" alt="Bash" title="Bash" width="38" height="38"/></picture>
 </p>
